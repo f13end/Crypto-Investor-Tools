@@ -327,7 +327,6 @@ https://coinpaprika.com/
 
 * **Coin360** Watch the heatmap of cryptocurrency prices, market capitalizations, and volumes on COIN360. Add our widget to track the price of BTC, ETH, XRP, LTC, BCH, ...
 https://coin360.com/
-
 * **Bloopa** Free live crypto bubble chart with CoinGecko data refreshed about every 60 seconds, plus token unlocks and staking comparison.
 https://bloopa.net
 
